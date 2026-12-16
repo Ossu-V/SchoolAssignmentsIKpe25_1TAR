@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="../SchoolAssginmentTest/SchoolAssginmentTest.csproj" Id="41a1fb10-19c4-4db0-b1f3-73d92d72ce72" />
   <Project Path="../SchoolAssignmentsIKpe25_1TAR.ApplicationServices/SchoolAssignmentsIKTpe25_1TAR.ApplicationServices.csproj" Id="412a2afb-19df-4711-807d-12e7e13ebf91" />
   <Project Path="../SchoolAssignmentsIKpe25_1TAR.Core/SchoolAssignmentsIKTpe25_1TAR.Core.csproj" Id="e9376176-317b-4048-a58b-af91348c271f" />
   <Project Path="../SchoolAssignmentsIKpe25_1TAR.Data/SchoolAssignmentsIKTpe25_1TAR.Data.csproj" Id="5e8df4cf-1d1f-4fd5-9279-272e8b996c61" />
