@@ -6,7 +6,7 @@ namespace SchoolAssignmentsIKpe25_1TAR.Core.Domain
 {
     public class SchoolAssignments
     {
-        public Guid Id { get; set; } = Guid.NewGuid();
+        public Guid Id { get; set; } 
         public string Title { get; set; } = string.Empty;
         public string Subject { get; set; } = string.Empty;
         public DateTime DueDate { get; set; }
