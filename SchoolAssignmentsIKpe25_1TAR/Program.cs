@@ -16,7 +16,6 @@ namespace SchoolAssignmentsIKpe25_1TAR
             //See on dependency injection, mis võimaldab meil kasutada teenuseid controllerites
             builder.Services.AddScoped<SchoolAssignmentsServices, SchoolAssignmentsServices>();
 
-
             //selleks, et tuleb installida Microsoft.EntityFrameworkCore.SqlServer
             //ja Microsoft.EntityFrameworkCore.Tools NuGet paketid
             //kui installitud, siis viidata namespacesis Microsoft.EntityFrameworkCore-le
