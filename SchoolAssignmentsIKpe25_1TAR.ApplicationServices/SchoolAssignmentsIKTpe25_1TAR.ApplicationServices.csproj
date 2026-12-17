@@ -14,4 +14,9 @@
     </PackageReference>
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\SchoolAssignmentsIKpe25_1TAR.Core\SchoolAssignmentsIKTpe25_1TAR.Core.csproj" />
+    <ProjectReference Include="..\SchoolAssignmentsIKpe25_1TAR.Data\SchoolAssignmentsIKTpe25_1TAR.Data.csproj" />
+  </ItemGroup>
+
 </Project>

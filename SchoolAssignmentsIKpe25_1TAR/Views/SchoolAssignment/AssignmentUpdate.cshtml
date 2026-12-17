@@ -1,1 +1,24 @@
-﻿
+﻿@model SchoolAssignmentsIKpe25_1TAR.Models.SchoolAssginment.AssignmentUpdateViewModel
+<h1>Muuda ülesannet</h1>
+
+<form asp-action="Update" method="post">
+    <div asp-validation-summary="All" class="text-danger"></div>
+    <input type="hidden" asp-for="Id" />
+    <input type="hidden" asp-for="Status" />
+
+    <div class="form-group row">
+        <label asp-for="Title" class="col-sm-2 col-form-label">Pealkiri</label>
+        <input asp-for="Title" class="form-control" />
+    </div>
+    <div class="form-group row">
+        <label asp-for="Subject" class="col-sm-2 col-form-label">Aine</label>
+        <input asp-for="Subject" class="form-control" />
+    </div>
+    <div class="form-group row">
+        <label asp-for="DueDate" class="col-sm-2 col-form-label">Tähtaeg</label>
+        <input asp-for="DueDate" class="form-control" />
+    </div>
+
+    <input type="submit" value="Salvesta" class="btn btn-primary" />
+    <a asp-action="Index" class="btn btn-success">Tagasi</a>
+</form>

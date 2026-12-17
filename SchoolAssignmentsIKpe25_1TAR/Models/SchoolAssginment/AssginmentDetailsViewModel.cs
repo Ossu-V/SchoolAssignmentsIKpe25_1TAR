@@ -1,6 +1,13 @@
-﻿namespace SchoolAssignmentsIKpe25_1TAR.Models.SchoolAssginment
+﻿using SchoolAssignmentsIKpe25_1TAR.Core.Domain;
+
+namespace SchoolAssignmentsIKpe25_1TAR.Models.SchoolAssginment
 {
-    public class AssginmentDetailsViewModel
+    public class AssignmentDetailsViewModel
     {
+        public Guid? Id { get; set; }
+        public string? Title { get; set; }
+        public string? Subject { get; set; }
+        public DateTime DueDate { get; set; }
+        public AssignmentStatus Status { get; set; }
     }
 }
