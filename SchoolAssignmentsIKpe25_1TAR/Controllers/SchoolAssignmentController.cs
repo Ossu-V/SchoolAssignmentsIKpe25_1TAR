@@ -189,5 +189,13 @@ namespace SchoolAssignmentsIKtpe25_1TAR.Controllers
 
             return RedirectToAction(nameof(Index));
         }
+
+        [HttpPost]
+        public async Task<IActionResult> ChangeStatus(Guid id, AssignmentStatus status)
+        {
+            await _assignmentService.ChangeStatus(id, status);
+            return RedirectToAction(nameof(Index));
+        }
+
     }
 }

@@ -1,8 +1,23 @@
 ﻿@model IEnumerable<SchoolAssignmentsIKpe25_1TAR.Models.SchoolAssginment.AssignmentIndexViewModel>
 
+@{
+    bool isUpcoming = Context.Request.Query["onlyUpcoming"] == "true";
+}
+
 <h1>Ülesanded</h1>
 
-<a asp-action="Create" class="btn btn-primary">Lisa ülesanne</a>
+<div class="mb-3">
+    <a asp-action="Create" class="btn btn-primary">Lisa ülesanne</a>
+
+    @if (isUpcoming)
+    {
+        <a asp-action="Index" class="btn btn-outline-secondary">Näita kõiki</a>
+    }
+    else
+    {
+        <a asp-action="Index" asp-route-onlyUpcoming="true" class="btn btn-outline-info">Lähenevad tähtajad</a>
+    }
+</div>
 
 <table class="table">
     <thead>
