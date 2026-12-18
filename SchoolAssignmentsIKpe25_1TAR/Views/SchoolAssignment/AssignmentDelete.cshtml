@@ -1,1 +1,27 @@
-﻿
+﻿@model SchoolAssignmentsIKpe25_1TAR.Models.SchoolAssginment.AssignmentDeleteViewModel
+
+<h1>Kustuta</h1>
+
+<div>
+    <h4>Kas oled kindel, et soovid ülesande kustutada?</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">Pealkiri</dt>
+        <dd class="col-sm-10">@Model.Title</dd>
+
+        <dt class="col-sm-2">Aine</dt>
+        <dd class="col-sm-10">@Model.Subject</dd>
+
+        <dt class="col-sm-2">Tähtaeg</dt>
+        <dd class="col-sm-10">@Model.DueDate.ToShortDateString()</dd>
+
+        <dt class="col-sm-2">Olek</dt>
+        <dd class="col-sm-10">@Model.Status</dd>
+    </dl>
+    <hr />
+    <form asp-action="DeleteConfirmation" method="post">
+        <input type="hidden" asp-for="Id" />
+        <input type="submit" value="Kustuta" class="btn btn-danger" />
+        <a asp-action="Index" class="btn btn-success">Tagasi</a>
+    </form>
+</div>
