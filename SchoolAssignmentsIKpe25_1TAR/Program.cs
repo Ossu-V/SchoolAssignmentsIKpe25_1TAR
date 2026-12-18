@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using SchoolAssignmentsIKpe25_1TAR.ApplicationServices.Services;
+using SchoolAssignmentsIKpe25_1TAR.Core.ServiceInterface;
 using SchoolAssignmentsIKpe25_1TAR.Data;
 
 namespace SchoolAssignmentsIKpe25_1TAR
@@ -14,7 +15,7 @@ namespace SchoolAssignmentsIKpe25_1TAR
             builder.Services.AddControllersWithViews();
 
             //See on dependency injection, mis võimaldab meil kasutada teenuseid controllerites
-            builder.Services.AddScoped<SchoolAssignmentsServices, SchoolAssignmentsServices>();
+            builder.Services.AddScoped<ISchoolAssignmentsServices, SchoolAssignmentsServices>();
 
             //selleks, et tuleb installida Microsoft.EntityFrameworkCore.SqlServer
             //ja Microsoft.EntityFrameworkCore.Tools NuGet paketid
