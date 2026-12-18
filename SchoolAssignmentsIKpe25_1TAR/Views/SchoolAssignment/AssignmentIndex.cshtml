@@ -1,1 +1,33 @@
-﻿
+﻿@model IEnumerable<SchoolAssignmentsIKpe25_1TAR.Models.SchoolAssginment.AssignmentIndexViewModel>
+
+<h1>Ülesanded</h1>
+
+<a asp-action="Create" class="btn btn-primary">Lisa ülesanne</a>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Pealkiri</th>
+            <th>Aine</th>
+            <th>Tähtaeg</th>
+            <th>Olek</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Title</td>
+                <td>@item.Subject</td>
+                <td>@item.DueDate.ToShortDateString()</td>
+                <td>@item.Status</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-info">Detailid</a>
+                    <a asp-action="Update" asp-route-id="@item.Id" class="btn btn-warning">Muuda</a>
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-danger">Kustuta</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
